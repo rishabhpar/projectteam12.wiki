@@ -6,7 +6,7 @@
  3. [Tools and Approaches](https://github.com/rishabhpar/porjectteam12/wiki/Project-Plan#tools-and-approaches)
  4. [Feature Summaries](https://github.com/rishabhpar/porjectteam12/wiki/Project-Plan#feature-summaries)
  5. [GitHub Usage](https://github.com/rishabhpar/porjectteam12/wiki/Project-Plan#github-use)
- 6. Conventions
+ 6. [Conventions](https://github.com/rishabhpar/porjectteam12/wiki/Project-Plan#conventions)
 
 ## Summary
 
@@ -108,3 +108,15 @@ In order to do 2-factor authentication, we will send a random verification email
 ## GitHub Use
 
 We plan on using the GitHub project tab in the repository to document our ideas for features and corresponding user stories. Each project is actually a feature we will be using to meet system requirements and tackling stakeholder needs. Within each feature project we will have a Kanban board with three columns: Todo, In-progress, and Done. Each column will have cards which will house the user stories. A user story will be detailed with links to corresponding to Issues. Issues, a feature of GitHub, allows us to create short reminders about what work-items use developers need to work on. These Issues will be either a coding related work-item or a research related work-item. Essentially, Issues are a great way to keep track of tasks, enhancements, and bugs for your projects. They also allow us to assign work-items to members in our team.
+
+## Convention
+
+ - We will tabulate by using 4 spaces by encoding a tab input in the IDE to place 4 spaces.
+ - Class names - start with a capital letter and then camel-case afterwards.
+ - Method names - lower case and use underscores for readability.
+ - Variables - start with lower case and then do camel-case afterwards.
+ - Special structures, for instance: if/else, for, foreach, while and so on, should follow next rules:
+	-   There should be a space between the name of the structure and the following parentheses (for better readability)
+	-   Conditions should be separated with space (for better readability)
+	-   There is no space after the left bracket and before the right bracket
+	-   Inner conditions (cases or other code) should be indented with the tab
