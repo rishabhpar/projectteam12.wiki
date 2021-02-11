@@ -31,7 +31,7 @@ In order to do 2-factor authentication, we will send a random verification email
 
 ## Feature Summaries
 
-#### USER MANAGEMENT FEATURES
+#### USER MANAGEMENT
 
 [Feature 0)](https://github.com/rishabhpar/porjectteam12/projects/24) A landing page to serve as the front end for the users to view when they navigate to our web application.
 
@@ -69,7 +69,7 @@ In order to do 2-factor authentication, we will send a random verification email
 -   Encrypt user credentials immediately before sending messages to backend/database    
 -   This meets Stakeholder Nodel n and System Requirements m
 
-#### RESOURCE MANAGEMENT SECTION
+#### RESOURCE MANAGEMENT
 
 [Feature 7)](https://github.com/rishabhpar/porjectteam12/projects/16) A display area which shows the capacity of HWSet1 and HWSet2.
 -   UI for progress bar of percentage of resources available.    
@@ -87,7 +87,7 @@ In order to do 2-factor authentication, we will send a random verification email
 -   Blah blah    
 -   Blah blah
  
-#### DATA ACCESS SECTION
+#### DATA ACCESS
 
 [Feature 11)](https://github.com/rishabhpar/porjectteam12/projects/12) A display area (text) which shows a bulleted list of datasets available on the public dataset. Please note that physionet.org is provided as a suggested dataset. You can either use this dataset and/or recommend other datasets.
 -   Blah blah    
