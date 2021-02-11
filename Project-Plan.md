@@ -1,9 +1,9 @@
 # **Welcome to the porjectteam12 wiki!**
 
 ### Table of Contents
- 1. Project Summary
- 2. Sketch
- 3. Tools and Approaches
+ 1. [Project Summary](https://github.com/rishabhpar/porjectteam12/wiki/Project-Plan#summary)
+ 2. [Sketch](https://github.com/rishabhpar/porjectteam12/wiki/Project-Plan#sketch)
+ 3. [Tools and Approaches](https://github.com/rishabhpar/porjectteam12/wiki/Project-Plan#tools-and-approaches)
  4. Feature Summaries
  5. GitHub Usage
  6. Conventions
