@@ -4,7 +4,7 @@
  1. [Project Summary](https://github.com/rishabhpar/porjectteam12/wiki/Project-Plan#summary)
  2. [Sketch](https://github.com/rishabhpar/porjectteam12/wiki/Project-Plan#sketch)
  3. [Tools and Approaches](https://github.com/rishabhpar/porjectteam12/wiki/Project-Plan#tools-and-approaches)
- 4. Feature Summaries
+ 4. [Feature Summaries](https://github.com/rishabhpar/porjectteam12/wiki/Project-Plan#feature-summaries)
  5. GitHub Usage
  6. Conventions
 
