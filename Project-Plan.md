@@ -109,7 +109,7 @@ In order to do 2-factor authentication, we will send a random verification email
 
 We plan on using the GitHub project tab in the repository to document our ideas for features and corresponding user stories. Each project is actually a feature we will be using to meet system requirements and tackling stakeholder needs. Within each feature project we will have a Kanban board with three columns: Todo, In-progress, and Done. Each column will have cards which will house the user stories. A user story will be detailed with links to corresponding to Issues. Issues, a feature of GitHub, allows us to create short reminders about what work-items use developers need to work on. These Issues will be either a coding related work-item or a research related work-item. Essentially, Issues are a great way to keep track of tasks, enhancements, and bugs for your projects. They also allow us to assign work-items to members in our team.
 
-## Convention
+## Conventions
 
  - We will tabulate by using 4 spaces by encoding a tab input in the IDE to place 4 spaces.
  - Class names - start with a capital letter and then camel-case afterwards.
