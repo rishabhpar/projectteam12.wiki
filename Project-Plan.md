@@ -28,3 +28,79 @@ MEHA AND TEJAL PLACE HERE
 The frontend will be developed using React.js with help from HTML5 and CSS3 for styling. The backend will be created with Python in the Flask framework, especially to access and use database information via API. The database itself will be done with MongoDB to leverage the document-oriented program. The website itself will be hosted in Google Cloud so the website can be accessed by the public.
 
 In order to do 2-factor authentication, we will send a random verification email to the user who is logging in using the [Flask-Mail](https://pypi.org/project/Flask-Mail/) and [random2](https://pypi.org/project/random2/) Python packages. In order to encrypt sensitive data, we will use the [cryptography](https://pypi.org/project/cryptography/) Python package. In order to aid the development and test of our APIs, we will use [Postman](https://www.postman.com/). To access the PhysioNet databases, we will use the [wfdb](https://pypi.org/project/wfdb/) Python package. To allow users to download datasets as a zip, we will use the [download](https://pypi.org/project/download/) Python package. To allow users to preview the datasets, we will use the [preview-generator](https://pypi.org/project/preview-generator/) Python package.
+
+## Feature Summaries
+
+#### USER MANAGEMENT FEATURES
+
+[Feature 0)](https://github.com/rishabhpar/porjectteam12/projects/24) A landing page to serve as the front end for the users to view when they navigate to our web application.
+
+[Feature 1)](https://github.com/rishabhpar/porjectteam12/projects/5) A sign-in area where users can sign in by providing their user id and password. If a user clicks on New User, display a pop-up that allows them to enter a new user id and password.
+-   Implement the UI for a sign in page
+-   Implement the UI for a sign up page    
+-   Build an API with the following functions to communicate with the user login database
+-   authenticateCredentials(String userId, String password)
+-   createAccount(String userId, String password, String email)
+	-   This will return a response that verifies if the username and email are unique and add the credentials to the database with a flag for email verification. Once the email is verified then the flag is updated to active.
+-   verifyEmail()
+	-   Verifies the email before creating the new account. This step is needed because when we login we do 2fa with email, so a valid and unique email is required. This function will be implemented as a
+    
+[Feature 2)](https://github.com/rishabhpar/porjectteam12/projects/7) An area where users can create new projects, by providing project name, description, and projectID.
+-   Create a form to create a new Project. Requires a name, description and a unique ID
+-   After creating a new project the project will show up in the list of projects
+-   Add a login per project (possibly)
+
+[Feature 3)](https://github.com/rishabhpar/porjectteam12/projects/9) An area where users can choose to login to existing projects.
+-   This will be a UI that has a list of existing projects and a search bar. You can sort the projects based on creation date, last edited date, name of the project, etc.
+-   You can then select the project and login to the chosen project
+
+[Feature 4)](https://github.com/rishabhpar/porjectteam12/projects/11) A database where you can save user information and project information.
+-   The fields of the user information are userId (unique), email(unique), password, list of projectIDs the user is associated with. These are all encrypted. This will be in MongoDB. Primary Key (userId)
+-   The fields for the project information are userId (unique), projectId (unique per userId), creation date, last edited date, list of HW1 IDs used by the project, list of HW2 IDs used by the project. Primary Key(userId, projectId)
+-   The fields for the HW information is a HW Id (in combo with HW type is the unique key), HW type (HW1 or HW2 ..), a status (in use, not in use), working status (working, not working)
+ 
+[Feature 5)](https://github.com/rishabhpar/porjectteam12/projects/13) An API to access information stored in the database.
+-   Blah blah
+-   Blah blah
+
+[Feature 6)](https://github.com/rishabhpar/porjectteam12/projects/15) Security features to encrypt the userid and password.
+-   Encrypt and decrypt the userIds, passwords, and emails such that our software never sees any of the unencrypted personal information except exactly during the steps for verifying login.
+-   Encrypt the userId and password with a <insert technique> method of encryption    
+-   Encrypt user credentials immediately before sending messages to backend/database    
+-   This meets Stakeholder Nodel n and System Requirements m
+
+#### RESOURCE MANAGEMENT SECTION
+
+[Feature 7)](https://github.com/rishabhpar/porjectteam12/projects/16) A display area which shows the capacity of HWSet1 and HWSet2.
+-   UI for progress bar of percentage of resources available.    
+-   Blah blah
+
+[Feature 8)](https://github.com/rishabhpar/porjectteam12/projects/17) A display area which shows the availability of HWSet1 and HWSet2.
+-   Blah blah    
+-   Blah blah
+
+[Feature 9)](https://github.com/rishabhpar/porjectteam12/projects/19) A database where the HW information can be stored and can be retrieved from.
+-   Blah blah    
+-   Blah blah
+   
+[Feature 10)](https://github.com/rishabhpar/porjectteam12/projects/18) A display area which shows how many units of HWSet1 and HWSet2 user wants to checkout and later checking.
+-   Blah blah    
+-   Blah blah
+ 
+#### DATA ACCESS SECTION
+
+[Feature 11)](https://github.com/rishabhpar/porjectteam12/projects/12) A display area (text) which shows a bulleted list of datasets available on the public dataset. Please note that physionet.org is provided as a suggested dataset. You can either use this dataset and/or recommend other datasets.
+-   Blah blah    
+-   Blah blah
+    
+[Feature 12)](https://github.com/rishabhpar/porjectteam12/projects/14) An option to download one of the datasets as a zip file.
+-   Blah blah    
+-   Blah blah
+
+#### DEPLOYMENT  
+
+[Feature 13)](https://github.com/rishabhpar/porjectteam12/projects/21) Cloud
+
+[Feature 14)](https://github.com/rishabhpar/porjectteam12/projects/22) Testing
+
+[Feature 15)](https://github.com/rishabhpar/porjectteam12/projects/23) Scalable
