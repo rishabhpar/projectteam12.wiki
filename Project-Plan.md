@@ -21,8 +21,7 @@ In the project interface, the user will be able to view the HaaS provider’s st
 Another feature of the project interface is the ability to view datasets that can be helpful for the project. For example, if the first hardware set the HaaS provider has is a GPU, then a usage for the hardware would be for machine learning. Machine learning requires data, and having a feature which provides dataset recommendations would be helpful.
 
 ## Sketch
-
-MEHA AND TEJAL PLACE HERE
+Access sketch [here](EE-461L-design.pdf)
 
 ## Tools and Approaches
 The frontend will be developed using React.js with help from HTML5 and CSS3 for styling. The backend will be created with Python in the [Flask](https://pypi.org/project/Flask/) framework, especially to access and use database information via API. The database itself will be done with [MongoDB](https://pypi.org/project/mongoengine/) to leverage the document-oriented program. The website itself will be hosted in Google Cloud so the website can be accessed by the public.
