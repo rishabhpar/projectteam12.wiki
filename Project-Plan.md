@@ -29,6 +29,8 @@ In order to do 2-factor authentication, we will send a random verification email
 
 ## Feature Summaries
 
+A view of our progress can be found [here](https://github.com/rishabhpar/porjectteam12/milestones?direction=asc&sort=title&state=open)
+
 #### USER MANAGEMENT
 
 [Feature 0)](https://github.com/rishabhpar/porjectteam12/projects/24) A landing page to serve as the front end for the users to view when they navigate to our web application.
