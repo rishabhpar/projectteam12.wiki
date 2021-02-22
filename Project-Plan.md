@@ -43,7 +43,7 @@ A view of our progress can be found [here](https://github.com/rishabhpar/porject
 -   createAccount(String userId, String password, String email)
 	-   This will return a response that verifies if the username and email are unique and add the credentials to the database with a flag for email verification. Once the email is verified then the flag is updated to active.
 -   verifyEmail()
-	-   Verifies the email before creating the new account. This step is needed because when we login we do 2fa with email, so a valid and unique email is required. This function will be implemented as a
+	-   Verifies the email before creating the new account. This step is needed because when we login we do 2fa with email, so a valid and unique email is required. This function will be implemented as a button that is sent in an email to the email associated with the account.
     
 [Feature 2)](https://github.com/rishabhpar/porjectteam12/projects/7) An area where users can create new projects, by providing project name, description, and projectID.
 -   Create a form to create a new Project. Requires a name, description and a unique ID
