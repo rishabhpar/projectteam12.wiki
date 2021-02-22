@@ -60,8 +60,31 @@ A view of our progress can be found [here](https://github.com/rishabhpar/porject
 -   The fields for the HW information is a HW Id (in combo with HW type is the unique key), HW type (HW1 or HW2 ..), a status (in use, not in use), working status (working, not working)
  
 [Feature 5)](https://github.com/rishabhpar/porjectteam12/projects/13) An API to access information stored in the database.
--   Blah blah
--   Blah blah
+- Create Data Access Objects that will allow us to interface with each database.
+- These objects will have functions depending on the use cases of each database (reading, writing, updating, etc).
+- **User Information (DB1)**
+  - A Function to connect the Data Access Object to the DB
+  - A Function that verifies login credentials. Make sure that account is verified.
+  - A Function to store new account credentials / make sure information is unique (send response accordingly).
+  - A Function to update the status of an account to verified ( Once email verification has been made).
+  - A Function to send account verification email.
+  - Extension - A Function for forgotten passwords. (Sends a link to update the password to the email address).
+  - A Function for updating passwords (the information they type when updating will be sent into this backend function to make the database change)
+- **Project Information (DB2)**
+  - A Function to connect the Data Access Object to the DB
+  - A Function to get the list of all project IDs
+  - A Function to get details for a single project given a projectID
+  - A Function to create a new Project
+  - A Function to edit existing project Details (For example the last edited date will update every time a change is made to the project). ( Can take a JSON input to make the function more generic)
+  - A Function for deleting a project.
+- **Hardware Information (DB3)**
+  - A Function to connect the Data Access Object to the DB
+  - A Function to get the next HW<type> item that is not in use, but is working
+  - A Function to update the status of a HW item (Takes in a JSON to be generic and work for various types of updates).
+  - A Function to add a new HW item to database
+  - A Function to delete a HW item from the database
+
+
 
 [Feature 6)](https://github.com/rishabhpar/porjectteam12/projects/15) Security features to encrypt the userid and password.
 -   Encrypt and decrypt the userIds, passwords, and emails such that our software never sees any of the unencrypted personal information except exactly during the steps for verifying login.
