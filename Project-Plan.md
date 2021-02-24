@@ -55,10 +55,9 @@ A view of our progress can be found [here](https://github.com/rishabhpar/porject
 -   You can then select the project and login to the chosen project
 
 [Feature 4)](https://github.com/rishabhpar/porjectteam12/projects/11) A database where you can save user information and project information.
--   The fields of the User Information (DB1) are userId (unique), email(unique), password, list of projectIDs the user is associated with. These are all encrypted. This will be in MongoDB. Primary Key (userId)
--   The fields for the Project Information (DB2)  are userId (unique), projectId (unique per userId), creation date, last edited date, list of HW1 IDs used by the project, list of HW2 IDs used by the project.  Primary Key(userId, projectId)
--   The fields for the HW Information (DB3) is a HW Id (in combo with HW type is the unique key), HW type (HW1 or HW2 ..), a status (in use, not in use), working status (working, not working)
--   The reasons for not merging DB2 and DB3 is so that we have a method of seeing all HW items, even the ones that are not assigned to a project at the moment.
+-   The fields of the **User Information (DB1)** are userId (unique), email(unique), password, list of projectIDs the user is associated with. These are all encrypted. This will be in MongoDB. **Primary Key (userId)**
+-   The fields for the **Project Information (DB2)**  are userId (unique), projectId (unique per userId), creation date, last edited date, list of HW1 IDs used by the project, list of HW2 IDs used by the project.  **Primary Key(userId, projectId)**
+-   The reasons for not merging DB2 and DB3 (see Feature 9) is so that we have a method of seeing all HW items, even the ones that are not assigned to a project at the moment.
 
 [Feature 5)](https://github.com/rishabhpar/porjectteam12/projects/13) An API to access information stored in the database.
 - Create Data Access Objects that will allow us to interface with each database.
@@ -104,8 +103,8 @@ A view of our progress can be found [here](https://github.com/rishabhpar/porject
 -   Blah blah
 
 [Feature 9)](https://github.com/rishabhpar/porjectteam12/projects/19) A database where the HW information can be stored and can be retrieved from.
--   Blah blah    
--   Blah blah
+-   HW Information will be stored in its own MongoDB database (NoSQL - document database).
+-   The fields for the **HW Information (DB3)** is a HW Id (in combo with HW type is the unique key) , HW type (HW1 or HW2 ..), a status (in use, not in use), working status (working, not working). **Primary Key (HW Id, HW type)**
    
 [Feature 10)](https://github.com/rishabhpar/porjectteam12/projects/18) A display area which shows how many units of HWSet1 and HWSet2 user wants to checkout and later checking.
 -   Blah blah    
