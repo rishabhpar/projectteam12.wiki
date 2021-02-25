@@ -95,26 +95,28 @@ In order to do 2-factor authentication, we will send a random verification email
 #### RESOURCE MANAGEMENT
 
 [Feature 7)](https://github.com/rishabhpar/porjectteam12/projects/16) A display area which shows the capacity of HWSet1 and HWSet2.
--   UI for progress bar of percentage of resources available.    
--   Blah blah
+-   UI for progress bar to show resources capacity.
+-   Hovering over it will display this information in detail with numbers.
+
 
 [Feature 8)](https://github.com/rishabhpar/porjectteam12/projects/17) A display area which shows the availability of HWSet1 and HWSet2.
--   Blah blah    
--   Blah blah
+-   Progress bar to display availability of each HW set, total occupied, personal occupied, available.
+-   Hover over effect to demonstrate detailed amounts.
+
 
 [Feature 9)](https://github.com/rishabhpar/porjectteam12/projects/19) A database where the HW information can be stored and can be retrieved from.
 -   HW Information will be stored in its own MongoDB database (NoSQL - document database).
 -   The fields for the **HW Information (DB3)** is a HW Id (in combo with HW type is the unique key) , HW type (HW1 or HW2 ..), a status (in use, not in use), working status (working, not working). **Primary Key (HW Id, HW type)**
    
 [Feature 10)](https://github.com/rishabhpar/porjectteam12/projects/18) A display area which shows how many units of HWSet1 and HWSet2 user wants to checkout and later checking.
--   Blah blah    
--   Blah blah
+-   Entry box to fill out how much memory the user wishes to check in/check out.
+-   Toggle button to decide whether checking in memory or checking out memory.
+
  
 #### DATA ACCESS
 
 [Feature 11)](https://github.com/rishabhpar/porjectteam12/projects/12) A display area (text) which shows a bulleted list of datasets available on the public dataset. Please note that physionet.org is provided as a suggested dataset. You can either use this dataset and/or recommend other datasets.
--   Blah blah    
--   Blah blah
+-   We will have a new page that displays all the datasets and the user will be taken there after adding a new dataset.
     
 [Feature 12)](https://github.com/rishabhpar/porjectteam12/projects/14) An option to download one of the datasets as a zip file.
 -   We will put buttons next to the dataset names/links which will allow you to download as a zip file.
@@ -123,9 +125,19 @@ In order to do 2-factor authentication, we will send a random verification email
 
 [Feature 13)](https://github.com/rishabhpar/porjectteam12/projects/21) Cloud
 -   We will use Google Cloud to deploy our backend and Heroku to host the webpage.
--   We will use MongoDB Atlas (their cloud DB service) to host our database in the cloud as well. It works with GCP so it will work well with our stack.
+-   We will use MongoDB Atlas (MongoDB’s cloud database service) to host our database in the cloud as well. It works with GCP so it will work well with our stack.
 
 [Feature 14)](https://github.com/rishabhpar/porjectteam12/projects/22) Testing
+-   To ensure the product is reliable, we will test the core functions of the program as we develop. As we develop we will make sure to do thorough inspections when review pull requests. We will:
+    -   Test the functionality of the login screen as we develop
+    -   Test the communication between login screen and the database
+    -   Test the functionality of new project screen 
+    -   Test the communication between new project screen and the database
+    -   Test the communication between existing project search/display and the database
+    -   Test the functionality of the individual project screen to make sure the proper information is displayed regarding the hardware sets from the database
+    -   Test the communication between the ‘Find Datasets’ button in a project site and the PhysioNet database hosting site
+    -   Test our APIs with the service Postman
+    -   Retest all of the above after we deploy the product on the cloud
 
 [Feature 15)](https://github.com/rishabhpar/porjectteam12/projects/23) Scalable
 -   To make our product scalable we can use Cloud. This will let us add more servers as needed if our website gains more traction
