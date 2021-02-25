@@ -23,13 +23,13 @@ Another feature of the project interface is the ability to view datasets that ca
 ## Sketch
 Access sketch [here](https://github.com/rishabhpar/porjectteam12/blob/main/EE-461L-design.pdf)
 ## Tools and Approaches
-The frontend will be developed using React.js with help from HTML5 and CSS3 for styling. The backend will be created with Python in the [Flask](https://pypi.org/project/Flask/) framework, especially to access and use database information via API. The database itself will be done with [MongoDB](https://pypi.org/project/mongoengine/) to leverage the document-oriented program. The website itself will be hosted in Google Cloud so the website can be accessed by the public.
+The frontend will be developed using React.js with help from HTML5 and CSS3 for styling. The backend will be created with Python in the [Flask](https://pypi.org/project/Flask/) framework, especially to access and use database information via API. The database itself will be done with [MongoDB](https://pypi.org/project/mongoengine/) to leverage the document-oriented program. The website backend itself will be hosted in Google Cloud and the application on Heroku so the website can be accessed by the public.
 
 In order to do 2-factor authentication, we will send a random verification email to the user who is logging in using the [Flask-Mail](https://pypi.org/project/Flask-Mail/) and [random2](https://pypi.org/project/random2/) Python packages. In order to encrypt sensitive data, we will use the [cryptography](https://pypi.org/project/cryptography/) Python package. In order to aid the development and test of our APIs, we will use [Postman](https://www.postman.com/). To access the PhysioNet databases, we will use the [wfdb](https://pypi.org/project/wfdb/) Python package. To allow users to download datasets as a zip, we will use the [download](https://pypi.org/project/download/) Python package. To allow users to preview the datasets, we will use the [preview-generator](https://pypi.org/project/preview-generator/) Python package.
 
 ## Feature Summaries
 
-A view of our progress can be found [here](https://github.com/rishabhpar/porjectteam12/milestones?direction=asc&sort=title&state=open)
+**A view of our progress can be found [here](https://github.com/rishabhpar/porjectteam12/milestones?direction=asc&sort=title&state=open).**
 
 #### USER MANAGEMENT
 
