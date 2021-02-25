@@ -1,4 +1,4 @@
-# **Welcome to the porjectteam12 wiki!**
+# **Welcome to the projectteam12 wiki!**
 
 ### Table of Contents
  1. [Project Summary](https://github.com/rishabhpar/porjectteam12/wiki/Project-Plan#summary)
