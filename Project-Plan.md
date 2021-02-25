@@ -117,16 +117,19 @@ In order to do 2-factor authentication, we will send a random verification email
 -   Blah blah
     
 [Feature 12)](https://github.com/rishabhpar/porjectteam12/projects/14) An option to download one of the datasets as a zip file.
--   Blah blah    
--   Blah blah
+-   We will put buttons next to the dataset names/links which will allow you to download as a zip file.
 
 #### DEPLOYMENT  
 
 [Feature 13)](https://github.com/rishabhpar/porjectteam12/projects/21) Cloud
+-   We will use Google Cloud to deploy our backend and Heroku to host the webpage.
+-   We will use MongoDB Atlas (their cloud DB service) to host our database in the cloud as well. It works with GCP so it will work well with our stack.
 
 [Feature 14)](https://github.com/rishabhpar/porjectteam12/projects/22) Testing
 
 [Feature 15)](https://github.com/rishabhpar/porjectteam12/projects/23) Scalable
+-   To make our product scalable we can use Cloud. This will let us add more servers as needed if our website gains more traction
+-   We planned ahead on the database design to scale for additional HW types that users can checkout
 
 ## GitHub Use
 
