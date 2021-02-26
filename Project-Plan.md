@@ -140,8 +140,9 @@ In order to do 2-factor authentication, we will send a random verification email
     -   Retest all of the above after we deploy the product on the cloud
 
 [Feature 15)](https://github.com/rishabhpar/porjectteam12/projects/23) Scalable
--   To make our product scalable we can use Cloud. This will let us add more servers as needed if our website gains more traction
+-   To make our product scalable we can use the cloud. This will let us add more servers as needed if our website gains more traction
 -   We planned ahead on the database design to scale for additional HW types that users can checkout
+-   We can research load balancers and the use of caches to increase scalability, although this would be if time permits. If there is enough time, we can implement caches first to improve request retrieval speed.
 
 ## GitHub Use
 
